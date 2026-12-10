@@ -1,0 +1,2 @@
+# Unified diff context preserves whitespace from the upstream Swift files.
+native-ios/*.patch -whitespace
